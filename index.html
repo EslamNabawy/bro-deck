@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Team. Every Company.</title>
+<meta name="claude:search" content="An animated web slide deck proposing a Software and AI Department for a group of companies in oil-field services, real estate, cabins and aluminium. The presenter pages through 15 slides with arrow keys or buttons; icons, small illustrations and simple bar and ring charts animate in. Deep teal and orange, minimal keynote style with large type.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: keynote pitch: one idea per slide, few words, very large type
+   IDEA: a smart system switching on across four companies
+   PICTURE: one AI core linked to four company nodes; per slide a simple chart or line illustration
+   COLOUR and TYPE: client palette, deep teal #093D52 + orange #F6AA43 on white; Inter 800 headlines
+   LAYOUT: 16:9 stage; headline top-left, one big visual or 3 charts below */
+:root{--u:1cqw;color-scheme:light;--t:#093D52;--o:#F6AA43;--od:#B8741A;--ink:#13232B;--sl:#4A5A62;--mu:#7D8E96;--ln:#D9E1E4;--tint:#EEF3F5;--ot:#FDF3E3;--g:#1F8A5B}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:#062C3B;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+.ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><symbol id="i-rig" viewBox="0 0 24 24"><path d="M10 2h4v2h-4z"/><path d="M11 4 7 22M13 4l4 18M8.6 15h6.8M9.4 10.5h5.2M7 22l8.4-7M17 22l-8.4-7M4 22h16"/></symbol><symbol id="i-smartphone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+  <path d="M12 18h.01" /></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" /></symbol><symbol id="i-message-circle-more" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+  <path d="M8 12h.01" />
+  <path d="M12 12h.01" />
+  <path d="M16 12h.01" /></symbol><symbol id="i-hard-hat" viewBox="0 0 24 24"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5" />
+  <path d="M14 6a6 6 0 0 1 6 6v3" />
+  <path d="M4 15v-3a6 6 0 0 1 6-6" />
+  <rect x="2" y="15" width="20" height="4" rx="1" /></symbol><symbol id="i-id-card" viewBox="0 0 24 24"><path d="M16 10h2" />
+  <path d="M16 14h2" />
+  <path d="M6.17 15a3 3 0 0 1 5.66 0" />
+  <circle cx="9" cy="11" r="2" />
+  <rect x="2" y="5" width="20" height="14" rx="2" /></symbol><symbol id="i-monitor-smartphone" viewBox="0 0 24 24"><path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8" />
+  <path d="M10 19v-3.96 3.15" />
+  <path d="M7 19h5" />
+  <rect width="6" height="10" x="16" y="12" rx="2" /></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+  <path d="M2 12h20" /></symbol><symbol id="i-sunrise" viewBox="0 0 24 24"><path d="M12 2v8" />
+  <path d="m4.93 10.93 1.41 1.41" />
+  <path d="M2 18h2" />
+  <path d="M20 18h2" />
+  <path d="m19.07 10.93-1.41 1.41" />
+  <path d="M22 22H2" />
+  <path d="m8 6 4-4 4 4" />
+  <path d="M16 18a4 4 0 0 0-8 0" /></symbol><symbol id="i-chart-column" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" /></symbol><symbol id="i-bell-ring" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0" />
+  <path d="M22 8c0-2.3-.8-4.3-2-6" />
+  <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" />
+  <path d="M4 2C2.8 3.7 2 5.7 2 8" /></symbol><symbol id="i-badge-check" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+  <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+  <path d="M20 3v4" />
+  <path d="M22 5h-4" />
+  <path d="M4 17v2" />
+  <path d="M5 18H3" /></symbol><symbol id="i-cctv" viewBox="0 0 24 24"><path d="M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97" />
+  <path d="M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z" />
+  <path d="M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15" />
+  <path d="M2 21v-4" />
+  <path d="M7 9h.01" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-clock-3" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <polyline points="12 6 12 12 16.5 12" /></symbol><symbol id="i-trending-down" viewBox="0 0 24 24"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7" />
+  <polyline points="16 17 22 17 22 11" /></symbol><symbol id="i-building-2" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" />
+  <path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" />
+  <path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" />
+  <path d="M10 6h4" />
+  <path d="M10 10h4" />
+  <path d="M10 14h4" />
+  <path d="M10 18h4" /></symbol><symbol id="i-triangle-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" />
+  <path d="M12 9v4" />
+  <path d="M12 17h.01" /></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+  <circle cx="12" cy="12" r="3" /></symbol><symbol id="i-hammer" viewBox="0 0 24 24"><path d="m15 12-8.373 8.373a1 1 0 1 1-3-3L12 9" />
+  <path d="m18 15 4-4" />
+  <path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172V7l-2.26-2.26a6 6 0 0 0-4.202-1.756L9 2.96l.92.82A6.18 6.18 0 0 1 12 8.4V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5" /></symbol><symbol id="i-ruler" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
+  <path d="m14.5 12.5 2-2" />
+  <path d="m11.5 9.5 2-2" />
+  <path d="m8.5 6.5 2-2" />
+  <path d="m17.5 15.5 2-2" /></symbol><symbol id="i-key-round" viewBox="0 0 24 24"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" />
+  <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></symbol><symbol id="i-user-round-check" viewBox="0 0 24 24"><path d="M2 21a8 8 0 0 1 13.292-6" />
+  <circle cx="10" cy="8" r="5" />
+  <path d="m16 19 2 2 4-4" /></symbol><symbol id="i-calendar-check" viewBox="0 0 24 24"><path d="M8 2v4" />
+  <path d="M16 2v4" />
+  <rect width="18" height="18" x="3" y="4" rx="2" />
+  <path d="M3 10h18" />
+  <path d="m9 16 2 2 4-4" /></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol><symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3" />
+  <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+  <path d="m21 3 1 11h-2" />
+  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+  <path d="M3 4h8" /></symbol><symbol id="i-banknote" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2" />
+  <circle cx="12" cy="12" r="2" />
+  <path d="M6 12h.01M18 12h.01" /></symbol><symbol id="i-coins" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6" />
+  <path d="M18.09 10.37A6 6 0 1 1 10.34 18" />
+  <path d="M7 6h1v4" />
+  <path d="m16.71 13.88.7.71-2.82 2.82" /></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></symbol><symbol id="i-container" viewBox="0 0 24 24"><path d="M22 7.7c0-.6-.4-1.2-.8-1.5l-6.3-3.9a1.72 1.72 0 0 0-1.7 0l-10.3 6c-.5.2-.9.8-.9 1.4v6.6c0 .5.4 1.2.8 1.5l6.3 3.9a1.72 1.72 0 0 0 1.7 0l10.3-6c.5-.3.9-1 .9-1.5Z" />
+  <path d="M10 21.9V14L2.1 9.1" />
+  <path d="m10 14 11.9-6.9" />
+  <path d="M14 19.8v-8.1" />
+  <path d="M18 17.5V9.4" /></symbol><symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3" />
+  <path d="M8.12 8.12 12 12" />
+  <path d="M20 4 8.12 15.88" />
+  <circle cx="6" cy="18" r="3" />
+  <path d="M14.8 14.8 20 20" /></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></symbol><symbol id="i-radio-tower" viewBox="0 0 24 24"><path d="M4.9 16.1C1 12.2 1 5.8 4.9 1.9" />
+  <path d="M7.8 4.7a6.14 6.14 0 0 0-.8 7.5" />
+  <circle cx="12" cy="9" r="2" />
+  <path d="M16.2 4.8c2 2 2.26 5.11.8 7.47" />
+  <path d="M19.1 1.9a9.96 9.96 0 0 1 0 14.1" />
+  <path d="M9.5 18h5" />
+  <path d="m8 22 4-11 4 11" /></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <circle cx="9" cy="7" r="4" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" /></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+  <path d="m21.854 2.147-10.94 10.939" /></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4" />
+  <path d="M3.34 19a10 10 0 1 1 17.32 0" /></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></symbol><symbol id="i-package" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />
+  <path d="M12 22V12" />
+  <path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7" />
+  <path d="m7.5 4.27 9 5.15" /></symbol><symbol id="i-circle-stop" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <rect x="9" y="9" width="6" height="6" rx="1" /></symbol><symbol id="i-languages" viewBox="0 0 24 24"><path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" /></symbol><symbol id="i-mouse-pointer-click" viewBox="0 0 24 24"><path d="M14 4.1 12 6" />
+  <path d="m5.1 8-2.9-.8" />
+  <path d="m6 12-1.9 2" />
+  <path d="M7.2 2.2 8 5.1" />
+  <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" /></symbol></g></svg>
+<style>
+.deck{display:flex;height:100vh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100vw;height:100vh;scroll-snap-align:start;display:grid;place-items:center}
+.stage{position:relative;width:min(100vw,177.78vh);aspect-ratio:16/9;background:#fff;overflow:hidden;container-type:inline-size;padding:calc(5*var(--u)) calc(6*var(--u))}
+.dark{background:var(--t);color:#fff}
+.kick{font-size:calc(1.5*var(--u));font-weight:700;color:var(--od)}
+.dark .kick{color:var(--o)}
+h2{margin:calc(.8*var(--u)) 0 0;font-size:calc(5*var(--u));line-height:1.04;font-weight:800;letter-spacing:-.025em;color:var(--t);text-wrap:balance}
+h2 em{font-style:normal;color:var(--o)}
+.src{position:absolute;left:calc(6*var(--u));bottom:calc(2.2*var(--u));max-width:calc(58*var(--u));font-size:calc(1.25*var(--u));color:var(--mu)}
+.ph{color:var(--od);border-bottom:calc(.2*var(--u)) solid var(--o)}
+.dark .ph{color:var(--o)}
+.tag{display:inline-block;font-size:calc(1.2*var(--u));font-weight:800;letter-spacing:.12em;color:var(--od);border:calc(.12*var(--u)) solid var(--o);padding:calc(.1*var(--u)) calc(.7*var(--u));vertical-align:middle}
+.bd{display:inline-grid;place-items:center;width:calc(4.4*var(--u));height:calc(4.4*var(--u));border-radius:50%;background:var(--ot);color:var(--od);font-size:calc(2.4*var(--u));flex:none}
+.bd.t{background:var(--tint);color:var(--t)}
+.illo{position:absolute;right:calc(6*var(--u));top:calc(4.6*var(--u));width:calc(9*var(--u));height:calc(9*var(--u));border-radius:50%;background:var(--tint);color:var(--t);display:grid;place-items:center;font-size:calc(5*var(--u))}
+.illo:after{content:"";position:absolute;inset:calc(-.7*var(--u));border-radius:50%;border:calc(.2*var(--u)) dashed var(--o);animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* motion */
+.r{opacity:0;transform:translateY(calc(1.6*var(--u)));transition:opacity .6s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*120ms + 150ms)}
+.on .r{opacity:1;transform:none}
+.grow{transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*120ms + 250ms)}
+.on .grow{transform:scaleX(1)}
+/* shared chart module: every column = viz (fixed height, baseline) + label row + caption */
+.c3,.c4{display:grid;gap:calc(4.5*var(--u));margin-top:calc(3.6*var(--u));align-items:start}
+.c3{grid-template-columns:repeat(3,minmax(0,1fr))}.c4{grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(3.6*var(--u))}
+.col{display:flex;flex-direction:column}
+.viz{height:calc(15*var(--u));display:flex;align-items:flex-end;gap:calc(1.4*var(--u));border-bottom:calc(.2*var(--u)) solid var(--t);padding:0 calc(.4*var(--u))}
+.viz .b{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.viz .b b{font-size:calc(2.2*var(--u));color:var(--t);margin-bottom:calc(.4*var(--u));white-space:nowrap;line-height:1}
+.viz .b i{display:block;width:100%;background:var(--tint);transform:scaleY(0);transform-origin:bottom;transition:transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*120ms + 300ms)}
+.viz .b i.hi{background:var(--o)}
+.on .viz .b i{transform:scaleY(1)}
+.lab{display:flex;gap:calc(1.4*var(--u));padding:0 calc(.4*var(--u));height:calc(2.8*var(--u));align-items:center}
+.lab span{flex:1;text-align:center;font-size:calc(1.4*var(--u));color:var(--sl);font-weight:600;white-space:nowrap}
+.viz.fig{flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:calc(1*var(--u));padding:0 0 calc(1.2*var(--u))}
+.viz.fig .bd{width:calc(5.6*var(--u));height:calc(5.6*var(--u));font-size:calc(3*var(--u))}
+.viz.fig>b{font-size:calc(5.4*var(--u));color:var(--t);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.viz.fig>b.sm{font-size:calc(3.4*var(--u));white-space:normal;line-height:1.1}
+.viz.ringv{align-items:center;justify-content:flex-start;padding:0 0 calc(1.2*var(--u))}
+.viz.same{align-items:center;justify-content:center;gap:calc(1.4*var(--u));background:var(--ot);font-size:calc(5*var(--u));color:var(--t);border-bottom-color:var(--o)}
+.viz.same b{color:var(--o);font-size:calc(4*var(--u))}
+.ring{position:relative;width:calc(13*var(--u));height:calc(13*var(--u));flex:none}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:10}
+.ring .bg{stroke:var(--tint)}
+.ring .fg{stroke:var(--o);stroke-linecap:round;stroke-dasharray:0 302;transition:stroke-dasharray 1.4s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*120ms + 300ms)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:calc(3.3*var(--u));font-weight:800;color:var(--t)}
+.cap{font-size:calc(2*var(--u));font-weight:700;color:var(--ink);margin-top:calc(.6*var(--u));line-height:1.25}
+.who2{font-size:calc(1.35*var(--u));color:var(--mu);margin-top:calc(.4*var(--u))}
+.first{position:absolute;left:calc(6*var(--u));right:calc(6*var(--u));bottom:calc(5.4*var(--u));display:flex;align-items:center;gap:calc(2*var(--u));background:var(--t);color:#fff;padding:calc(1.6*var(--u)) calc(2.4*var(--u))}
+.first .bd{background:rgba(246,170,67,.18);color:var(--o)}
+.first small{font-size:calc(1.4*var(--u));color:var(--o);font-weight:800;letter-spacing:.08em;white-space:nowrap}
+.first b{font-size:calc(2.6*var(--u))}
+.first span{font-size:calc(2*var(--u));color:#C9D6DC;margin-left:auto;text-align:right}
+</style>
+
+<main class="deck" id="deck">
+
+<!-- 1 COVER -->
+<style>
+.cv h1{position:absolute;left:calc(6*var(--u));top:calc(13*var(--u));margin:0;font-size:calc(7.4*var(--u));line-height:1;font-weight:800;letter-spacing:-.03em;color:#fff}
+.cv h1 em{font-style:normal;color:var(--o)}
+.cv .mark{position:absolute;left:calc(6*var(--u));top:calc(5*var(--u));font-size:calc(1.7*var(--u));font-weight:800;padding-left:calc(1.2*var(--u));border-left:calc(.45*var(--u)) solid var(--o)}
+.cv .tri{position:absolute;left:calc(6*var(--u));bottom:calc(6*var(--u));display:flex;gap:calc(5*var(--u))}
+.cv .tri b{display:block;font-size:calc(5*var(--u));color:var(--o);line-height:1}
+.cv .tri span{font-size:calc(1.8*var(--u));color:#C9D6DC}
+.sym{position:absolute;right:calc(6*var(--u));top:calc(7*var(--u));width:calc(40*var(--u));height:calc(40*var(--u))}
+.sym .co{color:#fff}
+</style>
+<section class="slide"><div class="stage dark cv">
+ <div class="mark r">Software &amp; AI Department</div>
+ <h1 class="r" style="--d:1">One Team.<br>Every Company.<br><em>Powered by AI.</em></h1>
+ <div class="tri"><div class="r" style="--d:3"><b>8</b><span>skills</span></div><div class="r" style="--d:4"><b>1</b><span>team</span></div><div class="r" style="--d:5"><b>30</b><span>days to first results</span></div></div>
+ <svg class="sym r" style="--d:2" viewBox="0 0 400 400" aria-hidden="true">
+  <g stroke="rgba(255,255,255,.28)" stroke-width="2" fill="none">
+   <path id="p1" d="M200 200 L70 70"/><path id="p2" d="M200 200 L330 70"/><path id="p3" d="M200 200 L70 330"/><path id="p4" d="M200 200 L330 330"/>
+   <path d="M70 70 L330 70 M330 70 L330 330 M330 330 L70 330 M70 330 L70 70" stroke-dasharray="4 10" stroke="rgba(255,255,255,.14)"/>
+  </g>
+  <g fill="#093D52" stroke="#fff" stroke-width="3"><rect x="40" y="40" width="60" height="60" rx="8"/><rect x="300" y="40" width="60" height="60" rx="8"/><rect x="40" y="300" width="60" height="60" rx="8"/><rect x="300" y="300" width="60" height="60" rx="8"/></g>
+  <g class="co"><svg x="54" y="54" width="32" height="32" class="ic"><use href="#i-rig"/></svg><svg x="314" y="54" width="32" height="32" class="ic"><use href="#i-building-2"/></svg><svg x="54" y="314" width="32" height="32" class="ic"><use href="#i-container"/></svg><svg x="314" y="314" width="32" height="32" class="ic"><use href="#i-layers"/></svg></g>
+  <circle cx="200" cy="200" r="58" fill="none" stroke="#F6AA43" stroke-width="2"><animate attributeName="r" values="44;80;44" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0;.6" dur="3.2s" repeatCount="indefinite"/></circle>
+  <circle cx="200" cy="200" r="42" fill="#F6AA43"/>
+  <svg x="178" y="178" width="44" height="44" class="ic" style="color:#093D52"><use href="#i-sparkles"/></svg>
+  <g fill="#F6AA43">
+   <circle r="6"><animateMotion dur="2.4s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#p1"/></animateMotion></circle>
+   <circle r="6"><animateMotion dur="2.4s" begin=".6s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+   <circle r="6"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#p4"/></animateMotion></circle>
+   <circle r="6"><animateMotion dur="2.4s" begin="1.8s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+  </g>
+ </svg>
+</div></section>
+
+<!-- 2 MORNING BRIEF -->
+<style>
+.mb{display:grid;grid-template-columns:1.55fr 1fr;gap:calc(4*var(--u));margin-top:calc(2.8*var(--u))}
+.mb .rows{display:grid;gap:calc(1.1*var(--u))}
+.mb .row{display:flex;gap:calc(1.4*var(--u));align-items:center}
+.mb .row small{display:block;font-size:calc(1.2*var(--u));font-weight:800;letter-spacing:.1em;color:var(--mu)}
+.mb .row span{font-size:calc(2*var(--u));font-weight:600;color:var(--ink);line-height:1.2}
+.mb .card{border:calc(.15*var(--u)) solid var(--ln);padding:calc(1.6*var(--u)) calc(2*var(--u))}
+.mb .card h4{margin:0 0 calc(1*var(--u));font-size:calc(1.6*var(--u));color:var(--t)}
+
+.dec{position:absolute;left:calc(6*var(--u));right:calc(6*var(--u));bottom:calc(5*var(--u));background:var(--t);color:#fff;padding:calc(1.4*var(--u)) calc(2*var(--u));display:flex;align-items:center;gap:calc(1.6*var(--u));font-size:calc(2.3*var(--u));font-weight:700}
+.dec .bd{background:rgba(246,170,67,.18);color:var(--o)}
+.dec b{color:var(--o);font-size:calc(3.2*var(--u))}
+.dec span{margin-left:auto;font-size:calc(1.7*var(--u));color:#C9D6DC;font-weight:500}
+</style>
+<section class="slide"><div class="stage">
+ <div class="kick r">7:00 am · on your phone · Arabic or English <span class="tag" style="margin-left:calc(1*var(--u))">EXAMPLE</span></div>
+ <h2 class="r" style="--d:1">Your whole group. One screen.</h2>
+ <div class="mb">
+  <div class="rows">
+   <div class="row r" style="--d:3"><span class="bd"><svg class="ic"><use href="#i-triangle-alert"/></svg></span><div><small>OIL-FIELD SERVICES</small><span>AI warning: Rig 1 mud pump vibration rising</span></div></div>
+   <div class="row r" style="--d:4"><span class="bd"><svg class="ic"><use href="#i-cctv"/></svg></span><div><small>OIL-FIELD SERVICES</small><span>AI camera: worker without a helmet</span></div></div>
+   <div class="row r" style="--d:5"><span class="bd t"><svg class="ic"><use href="#i-message-circle-more"/></svg></span><div><small>REAL ESTATE</small><span>18 new leads · first reply in 6 minutes</span></div></div>
+   <div class="row r" style="--d:6"><span class="bd t"><svg class="ic"><use href="#i-send"/></svg></span><div><small>CABINS &amp; CARAVANS</small><span>9 customers got photo updates</span></div></div>
+   <div class="row r" style="--d:7"><span class="bd t"><svg class="ic"><use href="#i-trending-down"/></svg></span><div><small>ALUMINIUM</small><span>Metal waste down to 4% (was 7%)</span></div></div>
+  </div>
+  <div class="card r" style="--d:5"><h4>Rig downtime, hours</h4>
+   <div class="viz" style="height:calc(13*var(--u))"><div class="b"><b>19</b><i style="height:100%;--d:6"></i></div><div class="b"><b>6</b><i class="hi" style="height:31.6%;--d:7"></i></div></div>
+   <div class="lab"><span>Last month</span><span>This month</span></div>
+  </div>
+ </div>
+ <div class="dec r" style="--d:9"><span class="bd"><svg class="ic"><use href="#i-bell-ring"/></svg></span><b>3</b> decisions need you today <span>Spare parts order drafted by AI · you approve</span></div>
+ <div class="src">Example only, not a promise of results. It starts with one company and grows.</div>
+</div></section>
+
+<!-- 3 EVERYONE WINS -->
+<style>
+.ew{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(6.5*var(--u)) calc(4*var(--u));margin-top:calc(6.5*var(--u))}
+.ew div{display:flex;gap:calc(1.6*var(--u));align-items:flex-start}
+.ew .bd{width:calc(5.6*var(--u));height:calc(5.6*var(--u));font-size:calc(3*var(--u))}
+.ew b{display:block;font-size:calc(3.6*var(--u));color:var(--t);line-height:1.1}
+.ew span{display:block;font-size:calc(2.6*var(--u));color:var(--sl);margin-top:calc(.5*var(--u));line-height:1.3}
+.ew .you{background:var(--t);padding:calc(1.4*var(--u));margin:calc(-1.4*var(--u))}
+.ew .you b{color:#fff}.ew .you span{color:#C9D6DC}.ew .you .bd{background:var(--o);color:var(--t)}
+</style>
+<section class="slide"><div class="stage">
+ <div class="kick r">Less paperwork. Faster answers. Fewer surprises.</div>
+ <h2 class="r" style="--d:1">Everyone in the group wins</h2>
+ <div class="ew">
+  <div class="r" style="--d:3"><span class="bd"><svg class="ic"><use href="#i-smartphone"/></svg></span><p style="margin:0"><b>Field teams</b><span>Report from a phone</span></p></div>
+  <div class="r" style="--d:4"><span class="bd"><svg class="ic"><use href="#i-wrench"/></svg></span><p style="margin:0"><b>Maintenance</b><span>Warned before a breakdown</span></p></div>
+  <div class="r" style="--d:5"><span class="bd"><svg class="ic"><use href="#i-message-circle-more"/></svg></span><p style="margin:0"><b>Sales</b><span>Every lead answered fast</span></p></div>
+  <div class="r" style="--d:6"><span class="bd"><svg class="ic"><use href="#i-hard-hat"/></svg></span><p style="margin:0"><b>Safety</b><span>Cameras flag missing helmets</span></p></div>
+  <div class="r" style="--d:7"><span class="bd"><svg class="ic"><use href="#i-id-card"/></svg></span><p style="margin:0"><b>HR</b><span>Alerts before papers expire</span></p></div>
+  <div class="you r" style="--d:9"><span class="bd"><svg class="ic"><use href="#i-monitor-smartphone"/></svg></span><p style="margin:0"><b>You</b><span>The whole group on one screen</span></p></div>
+ </div>
+</div></section>
+
+<!-- 4 PROOF -->
+<style>
+.bar88{position:absolute;left:calc(6*var(--u));right:calc(6*var(--u));bottom:calc(6.2*var(--u))}
+.bar88 .lbl{display:flex;align-items:baseline;gap:calc(1.6*var(--u));font-size:calc(2.3*var(--u));font-weight:700;color:var(--t);margin-bottom:calc(.8*var(--u))}
+.bar88 .lbl b{font-size:calc(4*var(--u));color:var(--o);line-height:1}
+.bar88 .lbl em{font-style:normal;color:var(--sl);font-weight:500}
+.bar88 .tk{height:calc(1.4*var(--u));background:var(--tint)}
+.bar88 .tk i{display:block;height:100%;width:88%;background:var(--t)}
+</style>
+<section class="slide"><div class="stage">
+ <div class="kick r">The proof</div>
+ <h2 class="r" style="--d:1">Others already get these results.</h2>
+ <div class="c4">
+  <div class="col r" style="--d:3"><div class="viz ringv"><div class="ring"><svg viewBox="0 0 120 120"><circle class="bg" cx="60" cy="60" r="48"/><circle class="fg" cx="60" cy="60" r="48" data-p="75"/></svg><b data-c="75" data-s="%">75%</b></div></div><div class="lab"></div><div class="cap">judge credibility by the website</div><div class="who2">Stanford</div></div>
+  <div class="col r" style="--d:4"><div class="viz"><div class="b"><b>1×</b><i style="height:14.3%;--d:5"></i></div><div class="b"><b>7×</b><i class="hi" style="height:100%;--d:5"></i></div></div><div class="lab"><span>an hour later</span><span>1st hour</span></div><div class="cap">reach the buyer</div><div class="who2">Harvard, 1.25M leads</div></div>
+  <div class="col r" style="--d:5"><div class="viz"><div class="b"><b>100</b><i style="height:100%;--d:6"></i></div><div class="b"><b>30</b><i class="hi" style="height:30%;--d:6"></i></div></div><div class="lab"><span>before</span><span>with warnings</span></div><div class="cap">70% fewer breakdowns, on average</div><div class="who2">Deloitte</div></div>
+  <div class="col r" style="--d:6"><div class="viz"><div class="b"><b>100</b><i style="height:100%;--d:7"></i></div><div class="b"><b>58</b><i class="hi" style="height:58%;--d:7"></i></div></div><div class="lab"><span>before</span><span>after 3 months</span></div><div class="cap">42% fewer safety-gear violations</div><div class="who2">Alliad, Dubai</div></div>
+ </div>
+ <div class="bar88 r" style="--d:8"><div class="lbl"><b data-c="88" data-s="%">88%</b>of companies already use AI. <em>Who moves first in your markets?</em></div><div class="tk"><i class="grow" style="--d:9"></i></div></div>
+ <div class="src">As reported · 88%: McKinsey, 2025 · bars: reported change, indexed to 100</div>
+</div></section>
+
+<!-- 4b VIDEO -->
+<style>
+.vid{display:grid;grid-template-columns:1.55fr 1fr;gap:calc(4*var(--u));margin-top:calc(3*var(--u));align-items:start}
+.vwrap{position:relative;background:var(--t)}
+.vwrap video{display:block;width:100%;aspect-ratio:16/9;background:#062C3B;object-fit:cover}
+.vsrc{display:flex;justify-content:space-between;gap:calc(1*var(--u));margin-top:calc(.8*var(--u));font-size:calc(1.3*var(--u));color:var(--mu)}
+.vsrc a{color:var(--t);font-weight:700;text-decoration:underline;text-decoration-color:var(--o)}
+.vpts div{display:flex;gap:calc(1.4*var(--u));align-items:center;padding:calc(1.35*var(--u)) 0;border-bottom:.12cqw solid var(--ln)}
+.vpts div:first-child{border-top:.35cqw solid var(--t)}
+.vpts span.bd{width:calc(4.8*var(--u));height:calc(4.8*var(--u));font-size:calc(2.5*var(--u))}
+.vpts b{display:block;font-size:calc(2.2*var(--u));color:var(--t);line-height:1.15}
+.vpts small{display:block;font-size:calc(1.45*var(--u));color:var(--sl)}
+.vnote{margin:calc(1.6*var(--u)) 0 0;background:var(--ot);border-left:.3cqw solid var(--o);padding:calc(1*var(--u)) calc(1.4*var(--u));font-size:calc(1.6*var(--u));font-weight:700;color:var(--t)}
+@media (max-aspect-ratio:1/1){.vid{grid-template-columns:minmax(0,1fr)}.vsrc,.vpts small{font-size:12.5px}.vpts b{font-size:16px}.vnote{font-size:14px}}
+</style>
+<section class="slide"><div class="stage">
+ <div class="kick r">AI + computer vision, in action</div>
+ <h2 class="r" style="--d:1">Cameras that <em>see</em> every site.</h2>
+ <div class="vid">
+  <div class="r" style="--d:2">
+   <div class="vwrap"><video id="deepx" src="media/deepx.mp4" poster="media/deepx.jpg" controls muted playsinline preload="metadata" aria-label="DeepX video: computer vision on a construction site"></video></div>
+   <div class="vsrc"><span>Example: DeepX, computer vision in construction</span><a href="https://www.youtube.com/watch?v=l1LYg9NCKWY" target="_blank" rel="noopener">Watch on YouTube</a></div>
+  </div>
+  <div>
+   <div class="vpts">
+    <div class="r" style="--d:4"><span class="bd"><svg class="ic"><use href="#i-triangle-alert"/></svg></span><p style="margin:0"><b>Danger zones</b><small>Alerts when people enter a restricted area</small></p></div>
+    <div class="r" style="--d:5"><span class="bd"><svg class="ic"><use href="#i-hard-hat"/></svg></span><p style="margin:0"><b>Safety gear</b><small>Spots unzipped vests and missing helmets</small></p></div>
+    <div class="r" style="--d:6"><span class="bd"><svg class="ic"><use href="#i-users"/></svg></span><p style="margin:0"><b>Head count</b><small>Knows how many people are on site</small></p></div>
+    <div class="r" style="--d:7"><span class="bd"><svg class="ic"><use href="#i-eye"/></svg></span><p style="margin:0"><b>Position tracking</b><small>Follows each worker's movement over time</small></p></div>
+   </div>
+   <p class="vnote r" style="--d:8">For your rigs, yards and workshops: we start on your existing cameras, at one site.</p>
+  </div>
+ </div>
+</div></section>
+
+<!-- 5 BRO WEBSITE -->
+<style>
+.sx{display:grid;grid-template-columns:7.2fr 1fr 1fr;column-gap:calc(2.4*var(--u))}
+.sx2{display:grid;grid-template-columns:calc(13*var(--u)) 1fr 1fr;column-gap:calc(2.4*var(--u));margin-top:calc(2.4*var(--u))}
+.shot{border:calc(.2*var(--u)) solid var(--ln);background:#fff}
+.shot.pv{border-color:var(--t)}
+.shot .bar{height:calc(1.8*var(--u));background:var(--ln);display:flex;gap:calc(.5*var(--u));align-items:center;padding:0 calc(.8*var(--u))}
+.shot.pv .bar{background:var(--t)}
+.shot .bar i{width:calc(.6*var(--u));height:calc(.6*var(--u));border-radius:50%;background:rgba(255,255,255,.7)}
+.shot img{display:block;width:100%;aspect-ratio:3;object-fit:cover;object-position:top}
+.stag{display:flex;align-items:baseline;gap:calc(1*var(--u));margin-bottom:calc(.8*var(--u))}
+.stag b{font-size:calc(1.9*var(--u));color:var(--t)}
+.stag span{font-size:calc(1.35*var(--u));color:var(--mu)}
+.stag.pv b{color:var(--od)}
+.cr{display:contents}
+.cr>span{display:flex;align-items:center;gap:calc(.9*var(--u));padding:calc(.95*var(--u)) 0;border-bottom:calc(.12*var(--u)) solid var(--ln);font-size:calc(1.75*var(--u));line-height:1.25}
+.cr .cl{font-weight:800;color:var(--t);font-size:calc(1.6*var(--u))}
+.cr .cl .ic{color:var(--o);font-size:calc(2*var(--u));flex:none}
+.cr .ct{color:var(--sl)}
+.cr .cp{color:var(--t);font-weight:700}
+.cr .cp .ic{color:var(--o);flex:none}
+.sx2 .hd{border-bottom:calc(.35*var(--u)) solid var(--t);height:0}
+.qrrow{display:flex;gap:calc(1.6*var(--u));align-items:center;margin-top:calc(2*var(--u))}.qrrow .qr{width:calc(7.5*var(--u));height:calc(7.5*var(--u));image-rendering:pixelated;border:calc(.4*var(--u)) solid #fff;outline:calc(.15*var(--u)) solid var(--ln)}.qrrow .lnk{display:block;font-size:calc(1.6*var(--u));color:var(--t);font-weight:700;text-decoration:underline;text-decoration-color:var(--o);text-underline-offset:.2em}.qrrow b{display:block;font-size:calc(1.9*var(--u));color:var(--t)}.qrrow span{display:block;font-size:calc(1.35*var(--u));color:var(--mu)}
+@media (max-aspect-ratio:1/1){
+ .sx2{grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);column-gap:8px}
+ .cr>span,.cr .cl{font-size:12px;align-items:flex-start} .cr .cl .ic{display:none}
+ .stag b{font-size:14px} .stag span,.qrrow span{font-size:11px} .qrrow b{font-size:14px} .qrrow .lnk{font-size:12px;word-break:break-all}
+ .sx{column-gap:8px} .qrrow .qr{width:72px;height:72px}
+}
+.qrc .qr{width:calc(9*var(--u));height:calc(9*var(--u));image-rendering:pixelated;border:calc(.4*var(--u)) solid #fff;outline:calc(.15*var(--u)) solid var(--ln);display:block;margin-bottom:calc(.8*var(--u))}.qrc b{display:block;font-size:calc(1.6*var(--u));color:var(--t)}.qrc .lnk{font-size:calc(1.35*var(--u));color:var(--t);font-weight:700;text-decoration:underline;text-decoration-color:var(--o)}
+@media (max-aspect-ratio:1/1){.qrc .qr{width:56px;height:56px}.qrc b{font-size:11px}.qrc .lnk{font-size:11px}.stag{flex-direction:column;gap:0}}
+</style>
+<section class="slide"><div class="stage">
+ <div class="kick r">We already started</div>
+ <h2 class="r" style="--d:1">BRO's website, today and <em>our preview.</em></h2>
+ <div class="sx2" style="margin-top:calc(3*var(--u));align-items:end">
+  <div class="qrc r" style="--d:4"><a href="https://eslamnabawy.github.io/bro-petroleum-preview/en/" target="_blank" rel="noopener" style="display:contents"><img class="qr" alt="QR code for the BRO website preview" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQgAAAEIAQAAAACLjVdSAAACXUlEQVR42u2aQdKcIBCFvxarmB1zA+cmeDOdm+FN9AbODqvQlwX+Saqy+Nch6Q2F4qJ5dL9Htya+sY7/K/7OFajU8arDBE47UTfmUU16qwIMEpfLQUrTb946SZr/+NQkKbV3Pg6zEfUuh2VErvjNbJo5zV6tRoPpeHxieqMeYJmbj/2w1hAPvx/t1rz1UkLW+32zGSuH2bjMOGltz9vTzGzGFT4xTaa+Yiwzs7E1jvplmSF9neQ0fT1tC9vzcTzh3Z09EIUp123o+by2sTX94TODZMVpJ84AQYnJlIPWqH9Nj0mZQfPlit8HzVIhrERJuUE9JmWIwhUgSio/OSqsNIf+8Qgr7wu8VkA+w2LCaR+U2mPkfXirg+MJYEfYIc5wmNnYntr6vKJxeu0sRgcfG+HC78NKi1k7TZcrhPWO2zUmTDm0xshImbDG+SdH1SyVJpy0DtI/WDMIKxNOOSiBFa+WOdtvr2jX2fvtFWcu+LyAs69jcxWBJ4vgtOc2gnwOy5Sw4xHau0c55bBGq9NFdMCQoHPat1dz2B4PWORUqv6ww56bjaiH1jiq43zAILuAT0yg3lf90WBtC+lm3oKXNFPnicvlFpX09+hb2Lfxrd5laj4LO8tIdz5oT4/dVvUYiK8KSfFqD/3TzMyM0+fPK86m4vf65rDYXB67OxKmAkNCHceTZeS667pNdiQ4reqN297W+xYZ+bbad9FXG47rvjM36W1tu/Cmw282MoHf2mPkUuNWBb8PadJ1dyLuPkxTObmH0wCm79H3yhDNrMCgNHX4ncbq2vb/n4lmV/wAn0ykmpM7iF0AAAAASUVORK5CYII="></a><b>Open the preview</b><a class="lnk" href="https://eslamnabawy.github.io/bro-petroleum-preview/en/" target="_blank" rel="noopener">Scan or click</a></div>
+  <div class="r" style="--d:2"><div class="stag"><b>Today</b><span>bro-eg.com</span></div><div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="media/site_today.jpg" alt="Top of bro-eg.com today"></div></div>
+  <div class="r" style="--d:3"><div class="stag pv"><b>Our preview</b><span>already built</span></div><a href="https://eslamnabawy.github.io/bro-petroleum-preview/en/" target="_blank" rel="noopener" class="shot pv" style="display:block"><div class="bar"><i></i><i></i><i></i></div><img src="media/site_preview.jpg" alt="Top of the new BRO website preview"></a></div>
+ </div>
+ <div class="sx2" style="margin-top:calc(1.2*var(--u))">
+  <span class="hd"></span><span class="hd"></span><span class="hd"></span>
+  <div class="cr r" style="--d:5"><span class="cl"><svg class="ic"><use href="#i-languages"/></svg>Language</span><span class="ct">English only</span><span class="cp"><svg class="ic"><use href="#i-badge-check"/></svg>English and Arabic</span></div>
+  <div class="cr r" style="--d:6"><span class="cl"><svg class="ic"><use href="#i-mouse-pointer-click"/></svg>First screen</span><span class="ct">“Drilling Services” and an About us button</span><span class="cp"><svg class="ic"><use href="#i-badge-check"/></svg>A clear promise and a quote button</span></div>
+  <div class="cr r" style="--d:7"><span class="cl"><svg class="ic"><use href="#i-message-circle-more"/></svg>Contact</span><span class="ct">Form asks name, email, address</span><span class="cp"><svg class="ic"><use href="#i-badge-check"/></svg>Quote request, plus WhatsApp</span></div>
+  <div class="cr r" style="--d:8"><span class="cl"><svg class="ic"><use href="#i-hard-hat"/></svg>Safety</span><span class="ct">No safety page in the menu</span><span class="cp"><svg class="ic"><use href="#i-badge-check"/></svg>Its own HSEQ section</span></div>
+ </div>
+<p class="vnote r" style="--d:9;margin-top:calc(1.6*var(--u))">Your real facts and photos go in before launch.</p>
+</div></section>
+
+<!-- 6 BUILT ONCE -->
+<style>
+.ex{display:flex;align-items:center;gap:calc(1.4*var(--u));margin-top:calc(3.4*var(--u));font-size:calc(1.9*var(--u));font-weight:800;color:var(--t)}
+.ex span.bd{width:calc(4.6*var(--u));height:calc(4.6*var(--u));font-size:calc(2.4*var(--u))}
+.bos{display:grid;grid-template-columns:1fr calc(4*var(--u)) 1fr calc(4*var(--u)) 1fr calc(4*var(--u)) 1fr;align-items:stretch;margin-top:calc(2.4*var(--u))}
+.bo{border:calc(.15*var(--u)) solid var(--ln);background:#fff;padding:calc(2*var(--u)) calc(1.8*var(--u));display:flex;flex-direction:column;gap:calc(.5*var(--u))}
+.bo.f{border:calc(.3*var(--u)) solid var(--o);background:var(--ot)}
+.bo span.bd{width:calc(5.4*var(--u));height:calc(5.4*var(--u));font-size:calc(2.9*var(--u));margin-bottom:calc(.8*var(--u))}
+.bo i{font-style:normal;font-size:calc(1.35*var(--u));font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--od)}
+.bo b{font-size:calc(2.5*var(--u));color:var(--t);line-height:1.1}
+.bo small{font-size:calc(1.55*var(--u));color:var(--sl)}
+.bo em{font-style:normal;margin-top:auto;padding-top:calc(1.2*var(--u));font-size:calc(1.4*var(--u));font-weight:800;color:var(--t)}
+.bo.f em{color:var(--od)}
+.ar{display:grid;place-items:center}
+.ar svg{width:calc(3.4*var(--u));fill:none;stroke:var(--o);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.one{display:grid;grid-template-columns:1fr 1fr;gap:calc(3*var(--u));margin-top:calc(3.2*var(--u))}
+.one div{border-top:calc(.35*var(--u)) solid var(--t);padding-top:calc(1.2*var(--u))}
+.one b{display:block;font-size:calc(2.3*var(--u));color:var(--t)}
+.one span{display:block;font-size:calc(1.6*var(--u));color:var(--sl);margin-top:calc(.4*var(--u))}
+@media (max-aspect-ratio:1/1){
+ .bos{grid-template-columns:minmax(0,1fr)} .ar svg{transform:rotate(90deg);width:22px} .ar{height:22px}
+ .bo{display:grid;grid-template-columns:auto 1fr;column-gap:12px;padding:7px 12px;gap:0}
+ .bos{margin-top:10px} .ex{margin-top:12px} .bo span.bd{grid-row:span 4;margin:0}
+ .bo b{font-size:17px} .bo i,.bo em{font-size:11px} .bo small,.one span{font-size:13px} .bo em{padding-top:2px}
+ .one{grid-template-columns:minmax(0,1fr);gap:14px} .one b,.ex{font-size:16px}
+}
+</style>
+<section class="slide"><div class="stage">
+ <div class="kick r">Why one team</div>
+ <h2 class="r" style="--d:1">Built once. <em>Used four times.</em></h2>
+ <div class="ex r" style="--d:2"><span class="bd"><svg class="ic"><use href="#i-cctv"/></svg></span>Example: the camera AI from the video</div>
+ <div class="bos">
+  <div class="bo f r" style="--d:4"><span class="bd"><svg class="ic"><use href="#i-rig"/></svg></span><i>Oil</i><b>Rig 1</b><small>Helmets and danger zones</small><em>Built here first</em></div>
+  <div class="ar r" style="--d:5"><svg viewBox="0 0 40 12"><path d="M0 6h34m-6-5 6 5-6 5"/></svg></div>
+  <div class="bo r" style="--d:6"><span class="bd"><svg class="ic"><use href="#i-building-2"/></svg></span><i>Real estate</i><b>Project sites</b><small>Buyers see progress</small><em>Same system, reused</em></div>
+  <div class="ar r" style="--d:7"><svg viewBox="0 0 40 12"><path d="M0 6h34m-6-5 6 5-6 5"/></svg></div>
+  <div class="bo r" style="--d:8"><span class="bd"><svg class="ic"><use href="#i-container"/></svg></span><i>Cabins</i><b>Workshop</b><small>Each unit tracked</small><em>Same system, reused</em></div>
+  <div class="ar r" style="--d:9"><svg viewBox="0 0 40 12"><path d="M0 6h34m-6-5 6 5-6 5"/></svg></div>
+  <div class="bo r" style="--d:10"><span class="bd"><svg class="ic"><use href="#i-layers"/></svg></span><i>Aluminium</i><b>Cutting line</b><small>Safety gear checked</small><em>Same system, reused</em></div>
+ </div>
+ <div class="one">
+  <div class="r" style="--d:11"><b>Each next company starts from a working system.</b><span>Not from zero.</span></div>
+  <div class="r" style="--d:12"><b>One team knows all four companies.</b><span>One contact. One standard. No four vendors.</span></div>
+ </div>
+</div></section>
+
+<!-- 7 OIL -->
+<section class="slide"><div class="stage">
+ <div class="illo r"><svg class="ic"><use href="#i-rig"/></svg></div>
+ <div class="kick r">Oil-field services</div>
+ <h2 class="r" style="--d:1">Fewer stopped days. <em>Faster reports.</em></h2>
+ <div class="c3"><div class="col r" style="--d:3"><div class="viz"><div class="b"><b>days</b><i style="height:100%;--d:4"></i></div><div class="b"><b>hours</b><i class="hi" style="height:18%;--d:4"></i></div></div><div class="lab"><span>before</span><span>with AI</span></div><div class="cap">Rig reports across 120+ rigs</div><div class="who2">ADNOC, UAE</div></div><div class="col r" style="--d:4"><div class="viz"><div class="b"><b>24</b><i style="height:100%;--d:5"></i></div><div class="b"><b>&lt;16</b><i class="hi" style="height:66%;--d:5"></i></div></div><div class="lab"><span>before</span><span>with monitoring</span></div><div class="cap">Minutes per pipe connection</div><div class="who2">Khalda, Egypt</div></div><div class="col r" style="--d:5"><div class="viz fig"><span class="bd"><svg class="ic"><use href="#i-coins"/></svg></span><b class="">~$320K</b></div><div class="lab"></div><div class="cap">Costs avoided by AI pump warnings</div><div class="who2">Nabors, USA · 4 rigs, 5 months</div></div></div>
+ <div class="first r" style="--d:7"><span class="bd"><svg class="ic"><use href="#i-smartphone"/></svg></span><small>FIRST BUILD</small><b>Daily Rig Report in One Tap</b><span>On your desk by morning</span></div>
+ <div class="src">As reported.</div>
+</div></section>
+
+<!-- 8 REAL ESTATE -->
+<style>
+.rcs{display:grid;grid-template-columns:1fr 1fr;gap:calc(1.6*var(--u));margin-top:calc(3*var(--u))}
+.rc{display:flex;gap:calc(1.6*var(--u));border:calc(.15*var(--u)) solid var(--ln);background:#fff;padding:calc(1.9*var(--u)) calc(2*var(--u))}
+.rc.f{border:calc(.3*var(--u)) solid var(--o);background:var(--ot)}
+.rc span.bd{width:calc(5*var(--u));height:calc(5*var(--u));font-size:calc(2.7*var(--u));flex:none}
+.rc b{display:block;font-size:calc(2.4*var(--u));color:var(--t);line-height:1.1}
+.rc p{margin:calc(.5*var(--u)) 0 calc(1*var(--u));font-size:calc(1.7*var(--u));color:var(--sl);line-height:1.3}
+.rc small{display:block;font-size:calc(1.35*var(--u));color:var(--t);font-weight:700;border-top:calc(.12*var(--u)) solid var(--ln);padding-top:calc(.8*var(--u))}
+.rc small i{font-style:normal;color:var(--od);text-transform:uppercase;letter-spacing:.08em;margin-right:.4em}
+.hum{margin-top:calc(2.2*var(--u));display:flex;align-items:center;gap:calc(1.2*var(--u));font-size:calc(1.9*var(--u));font-weight:800;color:var(--t)}
+.hum span.bd{width:calc(4.2*var(--u));height:calc(4.2*var(--u));font-size:calc(2.2*var(--u))}
+@media (max-aspect-ratio:1/1){.rcs{grid-template-columns:minmax(0,1fr);gap:8px} .rc{padding:9px 11px;gap:10px} .rc b{font-size:16px} .rc p{font-size:12.5px;margin:2px 0 5px} .rc small{font-size:11px;padding-top:4px} .hum{font-size:14px}}
+</style>
+<section class="slide"><div class="stage">
+ <div class="kick r">Real estate</div>
+ <h2 class="r" style="--d:1">Right unit. Right lead. <em>Right price.</em></h2>
+ <div class="rcs">
+  <div class="rc f r" style="--d:2"><span class="bd"><svg class="ic"><use href="#i-key-round"/></svg></span><div><b>Unit matching</b><p>The top 3 units for each buyer, with the reason.</p><small><i>Like</i> Nawy, Egypt · 15,000+ units in 800+ compounds, one search</small></div></div>
+  <div class="rc r" style="--d:3"><span class="bd"><svg class="ic"><use href="#i-user-round-check"/></svg></span><div><b>Sales copilot</b><p>Today's hottest leads. Call notes summed up. Follow-ups drafted.</p><small><i>Like</i> Lofty CRM, USA · Ranks leads daily and writes call recaps</small></div></div>
+  <div class="rc r" style="--d:4"><span class="bd"><svg class="ic"><use href="#i-send"/></svg></span><div><b>Client link</b><p>One link per buyer: matched units, installment calculator, 3D tour.</p><small><i>Like</i> Matterport · 3D tours of real homes and sites</small></div></div>
+  <div class="rc r" style="--d:5"><span class="bd"><svg class="ic"><use href="#i-gauge"/></svg></span><div><b>Pricing advisor</b><p>Suggests prices and payment plans from sales and demand.</p><small><i>Like</i> Zillow Zestimate · 1.8% median error on listed homes</small></div></div>
+ </div>
+ <div class="hum r" style="--d:7"><span class="bd"><svg class="ic"><use href="#i-users"/></svg></span>AI suggests. Your sales team talks to every client.<small style="margin-left:auto;font-size:calc(1.3*var(--u));font-weight:500;color:var(--mu)">Facts as reported by each company.</small></div>
+</div></section>
+
+<!-- 9 MADE TO ORDER -->
+<style>
+.mks{display:grid;grid-template-columns:1fr 1fr;gap:calc(3*var(--u));margin-top:calc(2.6*var(--u))}
+.mk{border-top:calc(.35*var(--u)) solid var(--t);padding-top:calc(1.4*var(--u));display:flex;flex-direction:column;gap:calc(1.3*var(--u))}
+.mkh{display:flex;align-items:center;gap:calc(1.2*var(--u))}
+.mkh span.bd{width:calc(4.4*var(--u));height:calc(4.4*var(--u));font-size:calc(2.4*var(--u))}
+.mkh b{font-size:calc(2.4*var(--u));color:var(--t)}
+.mkn b{display:block;font-family:var(--disp);font-size:calc(5.6*var(--u));line-height:.95;color:var(--t);font-weight:700}
+.mkn span{display:block;font-size:calc(1.75*var(--u));color:var(--ink);margin-top:calc(.4*var(--u))}
+.mkn small{display:block;font-size:calc(1.3*var(--u));color:var(--mu);margin-top:calc(.3*var(--u))}
+.mkf{background:var(--t);color:#fff;padding:calc(1.2*var(--u)) calc(1.6*var(--u));border-left:calc(.5*var(--u)) solid var(--o)}
+.mkf i{display:block;font-style:normal;font-size:calc(1.3*var(--u));color:var(--o);font-weight:700}
+.mkf b{display:block;font-size:calc(2.2*var(--u))}
+.mkf span{display:block;font-size:calc(1.5*var(--u));color:#C9D6DC}
+.mk ul{margin:0;padding:0;list-style:none;display:flex;gap:calc(1.2*var(--u));flex-wrap:wrap}
+.mk li{font-size:calc(1.5*var(--u));color:var(--t);font-weight:600;border:calc(.12*var(--u)) solid var(--ln);padding:calc(.5*var(--u)) calc(1*var(--u))}
+.own{margin-top:calc(2*var(--u));display:flex;align-items:center;gap:calc(1.2*var(--u));font-size:calc(1.9*var(--u));font-weight:800;color:var(--t)}
+.own span.bd{width:calc(4.2*var(--u));height:calc(4.2*var(--u));font-size:calc(2.2*var(--u))}
+.own small{margin-left:auto;font-size:calc(1.3*var(--u));font-weight:500;color:var(--mu)}
+@media (max-aspect-ratio:1/1){.mks{grid-template-columns:minmax(0,1fr);gap:14px} .mkn b{font-size:34px} .mkn span,.mkf span{font-size:12.5px} .mkh b,.mkf b{font-size:15px} .mk li,.mkn small,.mkf i{font-size:11px} .mk{gap:7px} .own{font-size:13px;flex-wrap:wrap} .own small{margin-left:0}}
+</style>
+<section class="slide"><div class="stage">
+ <div class="kick r">Cabins, caravans and aluminium</div>
+ <h2 class="r" style="--d:1">Built to order. The first correct quote wins.</h2>
+ <div class="mks">
+  <div class="r" style="--d:3"><div class="mk">
+   <div class="mkh"><span class="bd"><svg class="ic"><use href="#i-container"/></svg></span><b>Cabins and caravans</b></div>
+   <div class="mkn"><b>−90%</b><span>order errors after quotes were built from options</span><small>ATC, custom trailers, USA · quote time also halved</small></div>
+   <div class="mkf"><i>First build</i><b>Unit Tracker</b><span>Each unit's progress, with photo updates to the customer</span></div>
+   <ul><li>Priced quotes from options</li><li>Materials and stock on time</li></ul>
+  </div></div>
+  <div class="r" style="--d:5"><div class="mk">
+   <div class="mkh"><span class="bd"><svg class="ic"><use href="#i-layers"/></svg></span><b>Aluminium</b></div>
+   <div class="mkn"><b>8 h → 30 min</b><span>to make a cutting plan with optimisation software</span><small>CGP, glass fabricator, USA</small></div>
+   <div class="mkf"><i>First build</i><b>Quote in Minutes</b><span>Measurements in, priced quote out</span></div>
+   <ul><li>Cutting lists that waste less metal</li><li>Profile and glass stock tracked</li></ul>
+  </div></div>
+ </div>
+ <div class="own r" style="--d:7"><span class="bd"><svg class="ic"><use href="#i-handshake"/></svg></span>Your rigs need cabins. You make them. The first customer is already in the group.<small>Vendor-reported results. We measure your real number in week 1.</small></div>
+</div></section>
+
+<!-- 11 BONUS -->
+<style>
+.inc{margin-top:calc(6*var(--u));display:grid;grid-template-columns:repeat(3,1fr);gap:calc(4*var(--u))}
+.inc div{border-top:calc(.35*var(--u)) solid var(--t);padding-top:calc(1.6*var(--u))}
+.inc .pair{display:flex;align-items:center;gap:calc(1.2*var(--u));font-size:calc(3*var(--u));color:var(--o);font-weight:800}
+.inc .pair .bd{width:calc(6*var(--u));height:calc(6*var(--u));font-size:calc(3.2*var(--u))}
+.inc b{display:block;font-size:calc(3.2*var(--u));color:var(--t);margin-top:calc(2*var(--u))}
+.inc span{display:block;font-size:calc(2.4*var(--u));color:var(--sl);margin-top:calc(.6*var(--u))}
+</style>
+<section class="slide"><div class="stage">
+ <div class="kick r">Bonus</div>
+ <h2 class="r" style="--d:1">Your new systems can <em>earn money.</em></h2>
+ <div class="inc">
+  <div class="r" style="--d:3"><div class="pair"><span class="bd t"><svg class="ic"><use href="#i-rig"/></svg></span>→<span class="bd"><svg class="ic"><use href="#i-banknote"/></svg></span></div><b>Rig reports</b><span>A monitoring service for operators</span></div>
+  <div class="r" style="--d:4"><div class="pair"><span class="bd t"><svg class="ic"><use href="#i-container"/></svg></span>→<span class="bd"><svg class="ic"><use href="#i-banknote"/></svg></span></div><b>Unit Tracker</b><span>Camp management for sites</span></div>
+  <div class="r" style="--d:5"><div class="pair"><span class="bd t"><svg class="ic"><use href="#i-cctv"/></svg></span>→<span class="bd"><svg class="ic"><use href="#i-banknote"/></svg></span></div><b>Camera AI</b><span>A site-safety service for clients</span></div>
+ </div>
+ <div class="first r" style="--d:7"><span class="bd"><svg class="ic"><use href="#i-handshake"/></svg></span><b>Your companies sell it to clients they already know.</b><span>We start once your own systems run well</span></div>
+</div></section>
+
+<!-- 12 TRUST -->
+<style>
+.tr2{display:grid;grid-template-columns:1.15fr 1fr;gap:calc(5*var(--u));margin-top:calc(4.4*var(--u))}
+.stp div{display:flex;gap:calc(1.8*var(--u));align-items:center;padding:calc(1.7*var(--u)) 0;border-bottom:calc(.12*var(--u)) solid var(--ln)}
+.stp div:first-child{border-top:calc(.35*var(--u)) solid var(--t)}
+.stp span.bd{width:calc(5.4*var(--u));height:calc(5.4*var(--u));font-size:calc(2.8*var(--u));background:var(--t);color:var(--o)}
+.stp b{display:block;font-size:calc(3*var(--u));color:var(--t);line-height:1.1}
+.stp p{margin:0;font-size:calc(2*var(--u));color:var(--sl)}
+.stp p span{display:block}
+.pm div{display:flex;gap:calc(1.6*var(--u));align-items:center;padding:calc(3.4*var(--u)) 0;border-bottom:calc(.12*var(--u)) solid var(--ln)}
+.pm div:first-child{border-top:calc(.35*var(--u)) solid var(--o)}
+.pm b{display:block;font-size:calc(2.9*var(--u));color:var(--t);white-space:nowrap}
+.pm span{display:block;font-size:calc(2*var(--u));color:var(--sl)}
+.pm span.ph{display:inline;color:var(--od)}
+</style>
+<section class="slide"><div class="stage">
+ <div class="kick r">The trust</div>
+ <h2 class="r" style="--d:1">We agree the goals. <em>You track every step.</em></h2>
+ <div class="tr2">
+  <div class="stp">
+   <div class="r" style="--d:3"><span class="bd"><svg class="ic"><use href="#i-handshake"/></svg></span><p><b>Agree</b><span>Goals, targets and dates, set together in writing</span></p></div>
+   <div class="r" style="--d:4"><span class="bd"><svg class="ic"><use href="#i-calendar-check"/></svg></span><p><b>Every week</b><span>A short update: done, next, blocked</span></p></div>
+   <div class="r" style="--d:5"><span class="bd"><svg class="ic"><use href="#i-chart-column"/></svg></span><p><b>Every month</b><span>A one-page scorecard against what we agreed</span></p></div>
+   <div class="r" style="--d:6"><span class="bd"><svg class="ic"><use href="#i-smartphone"/></svg></span><p><b>Any time</b><span>Live progress on your phone</span></p></div>
+  </div>
+  <div class="pm">
+   <div class="r" style="--d:5"><span class="bd"><svg class="ic"><use href="#i-key-round"/></svg></span><p style="margin:0"><b>You own it.</b><span>Code, data and know-how stay in the group</span></p></div>
+   <div class="r" style="--d:6"><span class="bd"><svg class="ic"><use href="#i-user-round-check"/></svg></span><p style="margin:0"><b>AI drafts. People approve.</b><span>Data stays separate · NDA before day one</span></p></div>
+  </div>
+ </div>
+</div></section>
+
+<!-- 13 START -->
+<style>
+.wk{position:relative;display:grid;grid-template-columns:repeat(3,1fr);margin-top:calc(5*var(--u))}
+.wk .line{position:absolute;left:0;right:0;top:calc(3*var(--u));height:calc(.4*var(--u));background:var(--o)}
+.wk div{position:relative}
+.wk .bd{position:relative;width:calc(6.4*var(--u));height:calc(6.4*var(--u));font-size:calc(3.2*var(--u));background:var(--t);color:var(--o);box-shadow:0 0 0 calc(.6*var(--u)) #fff}
+.wk small{display:block;margin-top:calc(1.4*var(--u));font-size:calc(1.5*var(--u));font-weight:800;color:var(--od)}
+.wk b{display:block;font-size:calc(5*var(--u));color:var(--t);line-height:1.1}
+.wk span{font-size:calc(2.3*var(--u));color:var(--sl)}
+.dec2{position:absolute;left:calc(6*var(--u));right:calc(6*var(--u));bottom:calc(5.4*var(--u));display:grid;grid-template-columns:1fr 1fr;gap:calc(2*var(--u))}
+.dec2 p{margin:0;padding:calc(1.8*var(--u)) calc(2.2*var(--u));font-size:calc(2.4*var(--u));font-weight:700;color:var(--t);display:flex;gap:calc(1.2*var(--u));align-items:center}
+.dec2 p:first-child{background:var(--tint)}.dec2 p:last-child{background:var(--ot)}
+.dec2 .ic{font-size:calc(2.8*var(--u));color:var(--od)}
+</style>
+<section class="slide"><div class="stage">
+ <div class="kick r">The start · BRO's daily rig report</div>
+ <h2 class="r" style="--d:1">See the difference <em>in 30 days.</em></h2>
+ <div class="wk"><i class="line grow" style="--d:2"></i>
+  <div class="r" style="--d:3"><span class="bd"><svg class="ic"><use href="#i-eye"/></svg></span><small>WEEK 1</small><b>Look</b><span>Agree the goal</span></div>
+  <div class="r" style="--d:5"><span class="bd"><svg class="ic"><use href="#i-hammer"/></svg></span><small>WEEKS 2–3</small><b>Build</b><span>The new report</span></div>
+  <div class="r" style="--d:7"><span class="bd"><svg class="ic"><use href="#i-gauge"/></svg></span><small>WEEK 4</small><b>Measure</b><span>New vs old</span></div>
+ </div>
+ <div class="first r" style="--d:9"><span class="bd"><svg class="ic"><use href="#i-gauge"/></svg></span><small>DAY 30</small><b>New report vs. the old way</b><span>A clear before and after</span></div>
+</div></section>
+
+<!-- 14 CLOSE -->
+<style>
+.cl h1{position:absolute;left:calc(6*var(--u));top:calc(12*var(--u));margin:0;font-size:calc(8.6*var(--u));line-height:1;font-weight:800;letter-spacing:-.03em}
+.cl h1 em{font-style:normal;color:var(--o)}
+.cl .need{position:absolute;left:calc(6*var(--u));right:calc(6*var(--u));bottom:calc(6.5*var(--u));border-top:calc(.12*var(--u)) solid rgba(255,255,255,.3);padding-top:calc(2*var(--u));font-size:calc(2.4*var(--u));color:#C9D6DC}
+.cl .need div{display:flex;gap:calc(1.4*var(--u));align-items:flex-start}
+.cl .need .bd{background:rgba(246,170,67,.18);color:var(--o)}
+.cl .need b{display:block;color:#fff;font-size:calc(1.5*var(--u));letter-spacing:.08em;margin-bottom:calc(.4*var(--u))}
+.cl .hs{position:absolute;right:calc(6*var(--u));top:calc(10*var(--u));font-size:calc(22*var(--u));color:rgba(246,170,67,.9)}
+.cl .hs .ic{stroke-width:1.2}
+</style>
+<section class="slide"><div class="stage dark cl">
+ <div class="kick r">Your next step</div>
+ <h1 class="r" style="--d:1">One meeting.<br>One rig.<br><em>30 days.</em></h1>
+ <div class="hs r" style="--d:2"><svg class="ic"><use href="#i-handshake"/></svg></div>
+ <div class="need"><div class="r" style="--d:4"><span class="bd"><svg class="ic"><use href="#i-users"/></svg></span><p style="margin:0"><b>TO START, WE NEED</b>A decision-maker · someone who knows the work · your IT contact</p></div></div>
+</div></section>
+
+</main>
+
+<style>
+.nav{position:fixed;right:14px;bottom:12px;display:flex;align-items:center;gap:6px;background:rgba(6,44,59,.9);border-radius:999px;padding:4px 6px;color:#fff;font:600 14px Inter,sans-serif;z-index:5;transition:opacity .3s}
+.nav button{all:unset;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;font-size:18px}
+.nav button:hover,.nav button:focus-visible{background:rgba(246,170,67,.25);outline:2px solid #F6AA43}
+.nav .c{min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
+.prog{position:fixed;left:0;top:0;height:4px;background:#F6AA43;width:0;transition:width .4s ease;z-index:5}
+body.idle .nav{opacity:0}
+
+.stage span.bd{display:inline-grid;margin:0;text-align:center;line-height:1}
+.mb .row span.bd,.ew span.bd{font-size:calc(3*var(--u))}
+.ew span.bd{width:calc(5.6*var(--u));height:calc(5.6*var(--u))}
+.pm span.bd,.first span.bd,.dec span.bd{font-size:calc(2.4*var(--u));width:calc(4.4*var(--u));height:calc(4.4*var(--u))}
+.first span.bd,.dec span.bd{color:var(--o)}
+.inc span.bd{font-size:calc(3.8*var(--u));width:calc(7.4*var(--u));height:calc(7.4*var(--u))}
+.cl .need span.bd{font-size:calc(2.4*var(--u));width:calc(4.4*var(--u));height:calc(4.4*var(--u))}
+
+.flowm{display:none}
+/* phones held upright: same slides, reflowed into one column with larger type */
+@media (max-aspect-ratio:1/1){
+ .slide{place-items:start center}
+ .stage{--u:1.85cqw;width:100vw;height:100vh;aspect-ratio:auto;overflow-y:auto;overflow-x:hidden;padding:26px 20px 90px}
+ .first,.src,.bar88,.dec,.chips,.cv h1,.cv .mark,.cv .tri,.sym,.cl h1,.cl .need,.cl .hs,.dec2,.pv{position:static!important;transform:none;left:auto;right:auto;top:auto;bottom:auto}
+ .illo,.cl .hs{display:none}
+ .first,.bar88,.dec,.chips,.dec2,.cl .need{margin-top:24px}
+ .src{display:block;margin-top:16px;max-width:none}
+ .stage.cv,.stage.cl{display:flex;flex-direction:column;gap:18px}
+ .cv .sym{width:62vw;height:62vw;align-self:center;order:3}
+ .cv .tri{order:4}
+ .mb,.ws,.tr2,.inc,.c3,.dec2{grid-template-columns:minmax(0,1fr)!important}
+ .c4{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .c3,.c4{row-gap:26px}
+ .chips{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .wk{grid-template-columns:minmax(0,1fr);row-gap:18px}.wk .line{display:none}
+ .first,.dec{flex-wrap:wrap}.first span:not(.bd),.dec span:not(.bd){margin-left:0;text-align:left;width:100%}
+ .src,.who2,.lab span,.tag,.kick,.mb .row small,.qrrow span,.qrrow .lnk,.chips div{font-size:12.5px!important}
+ .lab{height:auto;min-height:28px;padding-top:4px;align-items:flex-start}
+ .lab span{white-space:normal;line-height:1.2}
+ .pm b{white-space:normal}
+ .mb .card{margin-top:6px}
+ .ew{grid-template-columns:minmax(0,1fr)!important;row-gap:22px}
+ .bar88 .lbl{flex-wrap:wrap;row-gap:4px}
+ .flow{display:none}
+ .flowm{display:grid;gap:12px;margin-top:22px}
+ .flowm p{margin:0;display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;font-size:15px;font-weight:700;color:var(--t)}
+ .flowm span{background:var(--tint);padding:10px 12px}
+ .flowm i{font-style:normal;color:var(--o);font-weight:800}
+ .flowm b{border:2px solid var(--t);padding:8px 10px;white-space:nowrap}
+ .flowm .end{grid-template-columns:1fr auto auto}.flowm .end i{grid-column:2}.flowm .end b{grid-column:3;background:var(--o);border-color:var(--o);font-size:18px}
+}
+
+/* ===== identity layer: one system for every slide ===== */
+@font-face{font-family:'InterV';src:url(media/fonts/inter-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Barlow Condensed';src:url(media/fonts/barlow-condensed-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Barlow Condensed';src:url(media/fonts/barlow-condensed-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{--disp:'Barlow Condensed','InterV',Inter,sans-serif}
+html,body{font-family:'InterV',Inter,system-ui,sans-serif}
+h2{font-family:var(--disp);font-weight:700;font-size:calc(6.2*var(--u));line-height:.96;letter-spacing:-.003em}
+h2 em{font-style:normal;color:inherit}
+.cv h1,.cl h1{font-family:var(--disp);font-weight:700;letter-spacing:-.005em;line-height:.92}
+.viz b,.fig b,.ring b,.mkn b,.pm b,.bar88 .lbl b,.cv .tri b{font-family:var(--disp);font-weight:700;letter-spacing:0}
+/* kicker: orange signal tick draws in, then the words */
+.kick{display:flex;align-items:center;gap:calc(.9*var(--u))}
+.kick::before{content:"";width:calc(2.6*var(--u));height:calc(.32*var(--u));background:var(--o);transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.2,.7,.2,1) .1s;flex:none}
+.on .kick::before{transform:scaleX(1)}
+/* headline: wiped in left to right, the one signature motion */
+h2.r{opacity:1;transform:none;clip-path:inset(-10% 100% -10% 0);transition:clip-path .9s cubic-bezier(.65,0,.25,1);transition-delay:.25s}
+.on h2.r{clip-path:inset(-10% 0 -10% 0)}
+/* everything else: short, quiet rise */
+.r:not(h2){transform:translateY(calc(.9*var(--u)));transition:opacity .5s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*90ms + 350ms)}
+.on .r:not(h2){transform:none}
+.first{border-left:calc(.55*var(--u)) solid var(--o)}
+/* act meter: where we are in the story */
+.prog{display:none}
+.act{position:absolute;left:calc(6*var(--u));right:calc(6*var(--u));top:calc(1.9*var(--u));display:grid;grid-template-columns:repeat(3,1fr);gap:calc(1*var(--u));pointer-events:none}
+.act div{font-size:calc(1.15*var(--u));font-weight:600;color:var(--mu);padding-top:calc(.7*var(--u));position:relative}
+.act div::before,.act div::after{content:"";position:absolute;left:0;right:0;top:0;height:calc(.28*var(--u));background:var(--ln)}
+.act div::after{background:var(--t);transform:scaleX(0);transform-origin:left}
+.act div.done::after{transform:scaleX(1)}
+.act div.now{color:var(--t)}
+.act div.now::after{background:var(--o);transition:transform .9s cubic-bezier(.2,.7,.2,1) .15s}
+.on .act div.now::after{transform:scaleX(var(--k,1))}
+.dark .act div,.stage.cl .act div{color:#8FA6B0}.dark .act div::before{background:rgba(255,255,255,.15)}
+@media (max-aspect-ratio:1/1){.act{left:20px;right:20px;top:8px}.act div{font-size:10px;padding-top:5px}.act div::before,.act div::after{height:3px}.stage{padding-top:36px}}
+@media (prefers-reduced-motion:reduce){h2.r{clip-path:none}.r{opacity:1!important;transform:none!important}.kick::before,.act div::after{transform:scaleX(1)}}
+</style>
+<div class="prog" id="prog"></div>
+<nav class="nav" aria-label="Slides"><button id="prev" aria-label="Previous slide">←</button><span class="c" id="cnt">1 / 14</span><button id="next" aria-label="Next slide">→</button><button id="fs" aria-label="Full screen">⤢</button></nav>
+
+<script>
+{
+const deck=document.getElementById('deck');
+const slides=[...deck.querySelectorAll('.slide')];
+const cnt=document.getElementById('cnt'),prog=document.getElementById('prog');
+const acts=['Why now','What we build','How we start'],actOf=[null,0,0,0,0,1,1,1,1,1,2,2,2,null];
+slides.forEach((sl,i)=>{const a=actOf[i];if(a==null)return;const st=sl.querySelector('.stage');const m=document.createElement('div');m.className='act';m.setAttribute('aria-hidden','true');
+ const same=actOf.map((x,j)=>x===a?j:-1).filter(j=>j>=0),k=(same.indexOf(i)+1)/same.length;
+ m.innerHTML=acts.map((t,j)=>`<div class="${j<a?'done':j===a?'now':''}" style="--k:${k}">${t}</div>`).join('');st.prepend(m);});
+
+const C=2*Math.PI*48;
+let cur=0;
+const go=i=>{i=Math.max(0,Math.min(slides.length-1,i));slides[i].scrollIntoView({behavior:'smooth',inline:'start'});};
+const count=el=>{const to=+el.dataset.c,s=el.dataset.s||'';const t0=performance.now(),dur=1200;
+ const step=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=Math.round(to*e)+s;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step);};
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const vids=[...document.querySelectorAll('video')];
+const show=s=>{
+ vids.forEach(v=>{if(!s.contains(v))v.pause()});
+ if(!still) s.querySelectorAll('video').forEach(v=>{const p=v.play();if(p)p.catch(()=>{})});
+ slides.forEach(x=>{if(x!==s){x.classList.remove('on');x.querySelectorAll('.ring .fg').forEach(f=>f.style.strokeDasharray='0 '+C)}});
+ s.classList.add('on');cur=slides.indexOf(s);
+ cnt.textContent=(cur+1)+' / '+slides.length;prog.style.width=((cur+1)/slides.length*100)+'%';
+ s.querySelectorAll('.ring .fg').forEach(f=>{f.style.strokeDasharray=(C*f.dataset.p/100)+' '+C});
+ if(!still) s.querySelectorAll('[data-c]').forEach(count);
+};
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&e.intersectionRatio>.6)show(e.target)}},{root:deck,threshold:[.6]});
+slides.forEach(s=>io.observe(s));
+show(slides[0]);
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+document.getElementById('fs').onclick=()=>{try{const d=document.documentElement;(document.fullscreenElement?document.exitFullscreen():d.requestFullscreen()).catch(()=>{});}catch(e){}};
+addEventListener('keydown',e=>{
+ if(['ArrowRight','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(cur+1)}
+ else if(['ArrowLeft','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(cur-1)}
+ else if(e.key==='Home'){go(0)}else if(e.key==='End'){go(slides.length-1)}
+});
+let tm;const wake=()=>{document.body.classList.remove('idle');clearTimeout(tm);tm=setTimeout(()=>document.body.classList.add('idle'),2500)};
+addEventListener('mousemove',wake);addEventListener('touchstart',wake,{passive:true});wake();
+}
+</script>
+</body>
+</html>
